@@ -15,6 +15,15 @@ Thumbs.db
 # Environment files
 .env
 .env.*
+!.env.example
 
 # Logs
 *.log
+
+# Proprietary / private planning docs
+context/
+sandbox_experimentation.md
+
+# Raw captured API/webhook data (embeds sandbox tokens and ngrok hostname)
+experiments/**/log.jsonl
+experiments/**/webhook-events.jsonl
